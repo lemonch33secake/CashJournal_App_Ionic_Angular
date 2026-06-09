@@ -1,0 +1,113 @@
+# Specifies intentionally untracked files to ignore when using Git
+# http://git-scm.com/docs/gitignore
+
+*~
+*.sw[mnpcod]
+.tmp
+*.tmp
+*.tmp.*
+UserInterfaceState.xcuserstate
+$RECYCLE.BIN/
+
+*.log
+log.txt
+
+/.sourcemaps
+/.versions
+/coverage
+
+# Ionic / Capacitor
+/.ionic
+/www
+/platforms
+/plugins
+/android
+/ios
+
+# Compiled output
+/dist
+/tmp
+/out-tsc
+/bazel-out
+
+# Node
+/node_modules
+npm-debug.log
+yarn-error.log
+pnpm-debug.log
+
+# IDEs and editors
+.idea/
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.history/*
+
+# Miscellaneous
+/.angular
+/.angular/cache
+.sass-cache/
+/.nx
+/.nx/cache
+/connect.lock
+/coverage
+/libpeerconnection.log
+testem.log
+/typings
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment files and app secrets
+.env
+.env.*
+!.env.example
+src/environments/environment.ts
+src/environments/environment.prod.ts
+src/environments/*.local.ts
+src/environments/*.secret.ts
+
+# Firebase / Google app config
+google-services.json
+GoogleService-Info.plist
+.firebaserc
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+firebase.json.local
+
+# Signing keys and certificates
+*.keystore
+*.jks
+*.p12
+*.p8
+*.pem
+*.key
+*.mobileprovision
+*.cer
+
+# Android / iOS local signing config
+local.properties
+key.properties
+android/key.properties
+android/app/google-services.json
+ios/App/App/GoogleService-Info.plist
+
+# Package manager and CLI auth tokens
+.npmrc
+.yarnrc
+.pnpmrc
+.netlify
+.vercel
